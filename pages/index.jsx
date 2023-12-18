@@ -42,18 +42,18 @@ export default function IndexPage({ amazon, walmart, ebay }) {
   return (
     <Layout>
       <NextSeo
-        title="Welcome to Fulldealsusa"
-        description="Get the best deals at Fulldealsusa.com, DEALS, OFFERS, PROMOTIONS and MORE..."
+        title="The Coupon Hive"
+        description="Get the best promos and deals"
         openGraph={{
-          siteName: "Fulldealsusa",
+          siteName: "the Coupon Hive",
           type: "website",
-          url: "https://www.fulldealsusa.com",
+          url: "https://thecouponhive.vercel.app/",
           title: "Fulldealsusa.com | Home",
           description:
-            "fulldealsusa.com - the best site for deals, freebies and more...",
+            "the best site for deals, freebies and more...",
           images: [
             {
-              url: "https://www.fulldealsusa.com/logo.png",
+              url: "https://thecouponhive.vercel.app/logo.png",
               width: 300,
               height: 300,
               alt: "Fulldealsusa.com",

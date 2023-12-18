@@ -29,21 +29,21 @@ export default function SearchPage() {
   return (
     <Layout>
       <NextSeo
-        title="Fulldealsusa.com | Search Product"
+        title="Search Product"
         description="Search deals - the best site for deals, freebies and more..."
         openGraph={{
-          siteName: "Fulldealsusa",
+          siteName: "The Coupon Hive",
           type: "page",
-          url: "https://www.fulldealsusa.com/search",
-          title: "fulldealsusa.com | Search Product",
+          url: "https://thecouponhive.vercel.app/search",
+          title: "Search Product",
           description:
             "Search deals - the best site for deals, freebies and more...",
           images: [
             {
-              url: "https://www.fulldealsusa.com/logo.png",
+              url: "https://thecouponhive.vercel.app/logo.png",
               width: 300,
               height: 300,
-              alt: "fulldealsusa.com",
+              alt: "https://thecouponhive.vercel.app/",
               type: "image/png",
             },
           ],

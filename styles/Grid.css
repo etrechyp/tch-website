@@ -1,0 +1,21 @@
+/*selector card*/
+#item-imagen.MuiGrid-item {
+    padding: 0;
+}
+
+#item-body.MuiGrid-item {
+    padding: 0;
+}
+
+/*launch icon from product card*/
+#LaunchIcon {
+    font-size: 14px;
+}
+
+/* grid menu*/
+#grid-menu.MuiGrid-item {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}

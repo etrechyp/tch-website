@@ -1,0 +1,9 @@
+ /* ad pricipal del home*/
+ .img-ad img {
+     max-width: 100%;
+     height: auto;
+     object-fit: contain;
+     display: block;
+     margin-left: auto;
+     margin-right: auto;
+ }

@@ -1,8 +1,6 @@
-"use client";
-
 import { useSession } from "next-auth/react";
 import { useRouter } from "next/router";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useMemo } from "react";
 import AdminDashboard from "/layout/admin/AdminDashboard";
 import Spin from "/layout/shared/spin";
 
@@ -42,8 +40,11 @@ export default function DashboardPage() {
   const router = useRouter();
   const { query } = router;
 
+  // Utiliza useMemo para evitar cambios innecesarios en dirPaths
+  const dirPaths = useMemo(() => ["Dashboard", "Product", "Stores", "Categories", "Users"], []);
+
   const [currentSection, setCurrentSection] = useState("");
-  const dirPaths = ["Dashboard", "Product", "Stores", "Categories", "Users"];
+
   const icons = [
     <DashboardIcon key={0} />,
     <SellIcon key={1} />,
@@ -61,7 +62,7 @@ export default function DashboardPage() {
       const view = dirPaths.filter(
         (view) => view.toLowerCase() === query["view"].toLowerCase()
       );
-      if (view) {
+      if (view.length > 0) {
         setCurrentSection(view[0]);
       }
     } else {

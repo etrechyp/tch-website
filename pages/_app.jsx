@@ -31,7 +31,7 @@ export default function App({
       /> */}
       <Head>
         <title>The Coupon Hive</title>
-        <link rel="shortcut icon" href="/logo.png" />
+        <link rel="shortcut icon" href="/isologo.png" />
         <meta property="og:title" content="Welcome" />
         <meta
           property="og:description"

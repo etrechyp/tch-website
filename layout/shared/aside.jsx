@@ -217,54 +217,7 @@ export default function AsideSection() {
           )}
         </ListItem>
       </List>
-      {loading ? (
-        <Box sx={{ display: "flex", justifyContent: isMobile ? "center" : "" }}>
-          <Skeleton
-            variant="text"
-            width={"50%"}
-            sx={{
-              bgcolor: "#C8C8C8",
-            }}
-          />
-        </Box>
-      ) : (
-        <Box>
-          <Box
-            className="img-ad"
-            display={"flex"}
-            sx={{ justifyContent: isMobile ? "center" : "", margin: "5px" }}
-          >
-            <Link
-              href="https://theblogcm.com/pbf/trackofr.asp?chnl=220363&ofr=1086764&uid="
-              target="_blank"
-            >
-              <img
-                src="/ads/theblogcm-square-ad.jpg"
-                width={200}
-                height={200}
-                alt="fulldealsusa.com best site for deals"
-              />
-            </Link>
-          </Box>
-          <Box
-            className="img-ad"
-            display={"flex"}
-            sx={{ justifyContent: isMobile ? "center" : "", margin: "5px" }}
-          >
-            <Link
-              href="https://shareasale.com/u.cfm?d=1063218&amp;m=32794&amp;u=3243778&amp;afftrack="
-              target="_blank"
-            >
-              <img
-                src="/ads/xavage.jpg"
-                width={200}
-                height={200}
-                alt="fulldealsusa.com best site for deals"
-              />
-            </Link>
-          </Box>
-        </Box>
-      )}
+
     </Box>
   );
 }

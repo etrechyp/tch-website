@@ -42,6 +42,7 @@ export default function App({
                     property="og:image"
                     content="https://thecouponhive.vercel.app/isologo.png"
                 />
+                <meta name='impact-site-verification' value='3d545a34-c4e0-4edc-93eb-40352692fe2d'></meta>
             </Head>
             <ThemeProvider theme={theme}>
                 <CssBaseline />

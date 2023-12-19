@@ -81,7 +81,7 @@ export default function DealsPage({ deals }) {
             "Deals, freebies and more...",
           images: [
             {
-              url: "https://www.thecouponhive.vercel.app/logo.png",
+              url: "https://www.thecouponhive.vercel.app/isologo.png",
               width: 300,
               height: 300,
               alt: "The Coupon Hive",

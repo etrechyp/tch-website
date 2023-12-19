@@ -53,7 +53,7 @@ export default function IndexPage({ amazon, walmart, ebay }) {
             "the best site for deals, freebies and more...",
           images: [
             {
-              url: "https://thecouponhive.vercel.app/logo.png",
+              url: "https://thecouponhive.vercel.app/isologo.png",
               width: 300,
               height: 300,
               alt: "The Coupon Hive",

@@ -40,7 +40,7 @@ export default function SearchPage() {
             "Search deals - the best site for deals, freebies and more...",
           images: [
             {
-              url: "https://thecouponhive.vercel.app/logo.png",
+              url: "https://thecouponhive.vercel.app/isologo.png",
               width: 300,
               height: 300,
               alt: "https://thecouponhive.vercel.app/",

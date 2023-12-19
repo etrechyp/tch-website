@@ -17,20 +17,20 @@ export default function ProductPage({ product }) {
   return (
     <Layout>
       <NextSeo
-        title={product?.name ?? "Fulldealsusa.com"}
-        description={product?.name ?? `Fulldealsusa.com`}
+        title={product?.name ?? "thecouponhive.com"}
+        description={product?.name ?? `The Coupon Hive`}
         openGraph={{
-          siteName: "Fulldealsusa",
+          siteName: "The Coupon Hive",
           type: "article",
           url: `https://thecouponhive.vercel.app/product/${product?._id}`,
-          title: product?.name ?? "Fulldealsusa.com",
-          description: product?.name ?? "Get the best deals at Fulldealsusa.com, DEALS, OFFERS, PROMOTIONS and MORE...",
+          title: product?.name ?? "The Coupon Hive",
+          description: product?.name ?? "DEALS, OFFERS, PROMOTIONS and MORE...",
           images: [
             {
-              url: product?.images[0] ?? "https://thecouponhive.vercel.app/logo.png",
+              url: product?.images[0] ?? "https://thecouponhive.vercel.app/isologo.png",
               width: 300,
               height: 300,
-              alt: product?.name ?? "Fulldealsusa.com",
+              alt: product?.name ?? "The Coupon Hive",
             },
           ],
         }}

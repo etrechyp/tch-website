@@ -251,13 +251,13 @@ export default function ProductID({ product }) {
               >
                 {`Make sure you're following me! I'll be posting all the best deals
               as they drop! Never miss another HOT RUN DEAL AGAIN!`}
-                <Tooltip arrow title="Join us Telegram Group" placement="top">
+                <Tooltip arrow title="Join Telegram" placement="top">
                   <ButtonBase
-                    href="https://t.me/fulldeal"
+                    href="https://t.me/TheCouponhive"
                     target="_blank"
                     sx={{ color: "blue" }}
                   >
-                    <strong>Join my Telegram Group</strong>
+                    <strong>Join Telegram</strong>
                   </ButtonBase>
                 </Tooltip>{" "}
                 where I post tons of online deals at{" "}
@@ -319,7 +319,7 @@ export default function ProductID({ product }) {
             className="ProductIDbyUsing"
             sx={{
               p: 1,
-              width: 728,
+              maxWidth: 728,
               height: "auto",
               backgroundColor: "#FFF7F7",
               borderRadius: "5px",
@@ -338,28 +338,6 @@ export default function ProductID({ product }) {
               is provided 'AS IS' and is subject to change or removal at any
               time. Promo codes, if any, may expire any time.`}
           </Typography>
-        </Grid>
-        <Grid item m={3}>
-          <Box className="img-ad">
-            <Link
-              href="https://zulily.gfpv.net/c/2513487/615532/9643"
-              target="_blank"
-              id="615532"
-            >
-              <img src="/ads/zulily-ad.png" alt="" width={728} height={90} />
-            </Link>
-          </Box>
-        </Grid>
-        <Grid item m={3}>
-          <Box className="img-ad">
-            <Link
-              href="https://zulily.gfpv.net/c/2513487/615532/9643"
-              target="_blank"
-              id="615532"
-            >
-              <img src="/ads/theblogcm-ad.jpg" alt="" width={728} height={90} />
-            </Link>
-          </Box>
         </Grid>
       </Grid>
     </Box>

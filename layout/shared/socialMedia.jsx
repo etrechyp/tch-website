@@ -52,7 +52,7 @@ export default function SocialMedia() {
             <ListItemText sx={isMobile ? { textAlign: "center" } : null}>
               <Link
                 style={styles.menuLink}
-                href="https://www.facebook.com/fulldealsusa"
+                href="https://www.facebook.com/thecouponhive"
               >
                 <FacebookIcon sx={{ fontSize: "32px", fill: "#4267b2" }} />
               </Link>
@@ -60,7 +60,7 @@ export default function SocialMedia() {
             <ListItemText sx={isMobile ? { textAlign: "center" } : null}>
               <Link
                 style={styles.menuLink}
-                href="https://www.instagram.com/fulldeals/"
+                href="https://www.instagram.com/thecouponhive/"
               >
                 <InstagramIcon
                   sx={{
@@ -73,7 +73,7 @@ export default function SocialMedia() {
             <ListItemText sx={isMobile ? { textAlign: "center" } : null}>
               <Link
                 style={styles.menuLink}
-                href="https://www.tiktok.com/@fulldeals"
+                href="https://www.tiktok.com/@thecouponhive"
               >
                 <svg
                   fill="#010101"
@@ -87,24 +87,8 @@ export default function SocialMedia() {
               </Link>
             </ListItemText>
             <ListItemText sx={isMobile ? { textAlign: "center" } : null}>
-              <Link style={styles.menuLink} href="https://t.me/fulldeal">
+              <Link style={styles.menuLink} href="https://t.me/TheCouponhive">
                 <TelegramIcon sx={{ fontSize: "32px", fill: "#0088cc" }} />
-              </Link>
-            </ListItemText>
-            <ListItemText sx={isMobile ? { textAlign: "center" } : null}>
-              <Link
-                style={styles.menuLink}
-                href="https://chat.whatsapp.com/HS5KMMmJ11q7ba5mnQ1HYO"
-              >
-                <WhatsAppIcon sx={{ fontSize: "32px", fill: "#4fce5d" }} />
-              </Link>
-            </ListItemText>
-            <ListItemText sx={isMobile ? { textAlign: "center" } : null}>
-              <Link
-                style={styles.menuLink}
-                href="https://www.pinterest.com/fulldeals/"
-              >
-                <PinterestIcon sx={{ fontSize: "32px", fill: "#c8232c" }} />
               </Link>
             </ListItemText>
           </ListItem>

@@ -7,7 +7,7 @@ import AsideSection from "@/layout/shared/aside";
 import SearchBar from "@/layout/widgets/searchBar";
 import SearchResults from "../layout/SearchResults";
 import SocialMedia from "../layout/shared/socialMedia";
-import Layout from "../layout/Layuot";
+import Layout from "../layout/Layout";
 import WhiteSpace from "../layout/shared/whiteSpace";
 
 export default function SearchPage() {

@@ -9,7 +9,7 @@ import { useRouter } from "next/router";
 import { NextSeo } from "next-seo";
 import Content from "../layout/shared/content";
 import WhiteSpace from "../layout/shared/whiteSpace";
-import Layout from "../layout/Layuot";
+import Layout from "../layout/Layout";
 import SocialMedia from "../layout/shared/socialMedia";
 
 export default function DealsPage({ deals }) {

@@ -5,7 +5,7 @@ import { Box, CircularProgress } from "@mui/material";
 export default function Spin() {
   const styles = {
     progress: {
-      color: "#ff0000",
+      color: "#d9bf18",
     },
   };
 

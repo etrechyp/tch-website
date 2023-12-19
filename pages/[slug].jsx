@@ -5,7 +5,7 @@ import ReturnLayout from "../layout/Return";
 import DisclaimerLayout from "../layout/Disclaimer";
 import DisclosureLayout from "@/layout/Disclosure";
 import PrivacyLayout from "../layout/Privacy";
-import Layout from "../layout/Layuot";
+import Layout from "../layout/Layout";
 import WhiteSpace from "../layout/shared/whiteSpace";
 import Custom404 from "./404";
 

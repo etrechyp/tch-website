@@ -16,20 +16,20 @@ export default function DisclosureLayout() {
   return (
     <div>
       <NextSeo
-        title="Fulldealsusa.com | Affiliate Disclosure"
-        description="Affiliate Disclosure - fulldealsusa.com"
+        title="The Coupon Hive | Affiliate Disclosure"
+        description="Affiliate Disclosure"
         openGraph={{
-          siteName: "Fulldealsusa",
+          siteName: "The Coupon Hive",
           type: "page",
-          url: "https://www.fulldealsusa.com/disclosure",
-          title: "fulldealsusa.com | Affiliate Disclosure",
-          description: "Affiliate Disclosure - fulldealsusa.com",
+          url: "https://thecouponhive.vercel.app/disclosure",
+          title: "The Coupon Hive | Affiliate Disclosure",
+          description: "Affiliate Disclosure",
           images: [
             {
-              url: "/logo.png",
+              url: "/isologo.png",
               width: 300,
               height: 300,
-              alt: "fulldealsusa.com",
+              alt: "The Coupon Hive",
               type: "image/png",
             },
           ],

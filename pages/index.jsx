@@ -5,7 +5,7 @@ import { NextSeo } from "next-seo";
 import { Grid, useMediaQuery, Box } from "@mui/material";
 import AsideSection from "../layout/shared/aside";
 import SocialMedia from "../layout/shared/socialMedia";
-import Layout from "../layout/Layuot";
+import Layout from "../layout/Layout";
 import Content from "../layout/shared/content";
 import WhiteSpace from "../layout/shared/whiteSpace";
 

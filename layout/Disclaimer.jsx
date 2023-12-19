@@ -16,20 +16,20 @@ export default function DisclaimerLayout() {
   return (
     <div>
       <NextSeo
-        title="Fulldealsusa.com | Disclaimer Policy"
-        description="Disclaimer Policy - fulldealsusa.com"
+        title="The Coupon Hive | Disclaimer Policy"
+        description="Disclaimer Policy"
         openGraph={{
           siteName: "Fulldealsusa",
           type: "page",
-          url: "https://www.fulldealsusa.com/disclaimerpolicy",
-          title: "fulldealsusa.com | Disclaimer Policy",
-          description: "Disclaimer Policy - fulldealsusa.com",
+          url: "https://thecouponhive.vercel.app/disclaimerpolicy",
+          title: "The Coupon Hive | Disclaimer Policy",
+          description: "Disclaimer Policy",
           images: [
             {
-              url: "/logo.png",
+              url: "/isologo.png",
               width: 300,
               height: 300,
-              alt: "fulldealsusa.com",
+              alt: "The Coupon Hive",
               type: "image/png",
             },
           ],
@@ -63,8 +63,8 @@ export default function DisclaimerLayout() {
           <p>
             Contacting us <br /> If you have any questions about this Disclaimer
             Policy, the practices of this site, or your dealings with this site,
-            please contact us. This document was last updated on December 5,
-            2021
+            please contact us. This document was last updated on December 19,
+            2023
           </p>
         </div>
       </Container>

@@ -3,7 +3,7 @@ import Image from "next/image";
 import { NextSeo } from "next-seo";
 import AsideSection from "@/layout/shared/aside";
 import ProductID from "@/layout/ProductID";
-import Layout from "../../layout/Layuot";
+import Layout from "../../layout/Layout";
 import WhiteSpace from "../../layout/shared/whiteSpace";
 import SocialMedia from "../../layout/shared/socialMedia";
 

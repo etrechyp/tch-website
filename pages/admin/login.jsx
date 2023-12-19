@@ -1,13 +1,11 @@
 "use client";
 
-import Avatar from "@mui/material/Avatar";
 import Button from "@mui/material/Button";
 import CssBaseline from "@mui/material/CssBaseline";
 import TextField from "@mui/material/TextField";
 import Link from "@mui/material/Link";
 import Grid from "@mui/material/Grid";
 import Box from "@mui/material/Box";
-import LockOutlinedIcon from "@mui/icons-material/LockOutlined";
 import Typography from "@mui/material/Typography";
 import Container from "@mui/material/Container";
 import { createTheme, ThemeProvider } from "@mui/material/styles";
@@ -24,8 +22,8 @@ function Copyright(props) {
       {...props}
     >
       {"Copyright © "}
-      <Link color="inherit" href="http://fulldealsusa.com">
-        FullDealsusa.com
+      <Link color="inherit" href="http://thecouponhive.vercel.app">
+        The Coupon Hive
       </Link>{" "}
       {new Date().getFullYear()}
       {"."}
@@ -34,6 +32,13 @@ function Copyright(props) {
 }
 
 const defaultTheme = createTheme();
+
+const styles = {
+  logo: {
+    width: "80px",
+    height: "80px",
+  },
+}
 
 export default function LogIn() {
   const { data: session } = useSession();
@@ -69,9 +74,9 @@ export default function LogIn() {
             justifyContent: "center",
           }}
         >
-          <Avatar sx={{ m: 1, bgcolor: "secondary.main" }}>
-            <LockOutlinedIcon />
-          </Avatar>
+          
+            <img style={styles.logo} src="/isologo.png" alt="Logo" />
+          
           <Typography component="h1" variant="h5">
             Sign in
           </Typography>
@@ -104,6 +109,7 @@ export default function LogIn() {
               type="submit"
               fullWidth
               variant="contained"
+              color="primary"
               sx={{ mt: 2, mb: 2 }}
             >
               Sign In

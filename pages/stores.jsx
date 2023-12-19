@@ -6,7 +6,7 @@ import { Box, Grid, useMediaQuery } from "@mui/material";
 import { NextSeo } from "next-seo";
 import SocialMedia from "../layout/shared/socialMedia";
 import WhiteSpace from "../layout/shared/whiteSpace";
-import Layout from "../layout/Layuot";
+import Layout from "../layout/Layout";
 
 export default function StoresPage() {
   const isMobile = useMediaQuery("(max-width: 900px)");

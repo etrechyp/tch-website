@@ -16,20 +16,20 @@ export default function ReturnLayout() {
   return (
     <div>
       <NextSeo
-        title="Fulldealsusa.com | Return Policy"
-        description="Return Policy - fulldealsusa.com"
+        title="The Coupon Hive | Return Policy"
+        description="Return Policy"
         openGraph={{
-          siteName: "Fulldealsusa",
+          siteName: "The Coupon Hive",
           type: "page",
-          url: "https://www.fulldealsusa.com/returnpolicy",
-          title: "fulldealsusa.com | Return Policy",
-          description: "Return Policy - fulldealsusa.com",
+          url: "https://thecouponhive.vercel.app/returnpolicy",
+          title: "The Coupon Hive | Return Policy",
+          description: "Return Policy",
           images: [
             {
-              url: "/logo.png",
+              url: "/isologo.png",
               width: 300,
               height: 300,
-              alt: "fulldealsusa.com",
+              alt: "The Coupon Hive |",
               type: "image/png",
             },
           ],

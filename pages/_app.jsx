@@ -8,42 +8,45 @@ import { CssBaseline } from "@mui/material";
 import Head from "next/head";
 
 export default function App({
-  Component,
-  pageProps: { session, ...pageProps },
+    Component,
+    pageProps: { session, ...pageProps },
 }) {
-  return (
-    <SessionProvider session={session}>
-       
-
-        <Script async src="https://www.googletagmanager.com/gtag/js?id=G-RK9NW55GYK"></Script>
-        <Script  id="google-analytics">
-          {`window.dataLayer = window.dataLayer || [];
+    return (
+        <SessionProvider session={session}>
+            <Script
+                async
+                src="https://www.googletagmanager.com/gtag/js?id=G-RK9NW55GYK"
+            ></Script>
+            <Script id="google-analytics">
+                {`window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', 'G-RK9NW55GYK',{page_path: window.location.pathname,});`}
-        </Script>
+            </Script>
 
+            <Script
+                async
+                src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5715039183452728"
+                crossOrigin="anonymous"
+            ></Script>
 
-
-        <Script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5715039183452728" crossOrigin="anonymous"></Script>
-
-      <Head>
-        <title>The Coupon Hive</title>
-        <link rel="shortcut icon" href="/isologo.png" />
-        <meta property="og:title" content="Welcome" />
-        <meta
-          property="og:description"
-          content="Get the best promos and deals"
-        />
-        <meta
-          property="og:image"
-          content="https://thecouponhive.vercel.app/isologo.png"
-        />
-      </Head>
-      <ThemeProvider theme={theme}>
-        <CssBaseline />
-        <Component {...pageProps} />
-      </ThemeProvider>
-    </SessionProvider>
-  );
+            <Head>
+                <title>The Coupon Hive</title>
+                <link rel="shortcut icon" href="/isologo.png" />
+                <meta property="og:title" content="Welcome" />
+                <meta
+                    property="og:description"
+                    content="Get the best promos and deals"
+                />
+                <meta
+                    property="og:image"
+                    content="https://thecouponhive.vercel.app/isologo.png"
+                />
+            </Head>
+            <ThemeProvider theme={theme}>
+                <CssBaseline />
+                <Component {...pageProps} />
+            </ThemeProvider>
+        </SessionProvider>
+    );
 }

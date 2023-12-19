@@ -47,7 +47,7 @@ export default function AdminDashboard({
   const drawer = (
     <Box>
       <Toolbar>
-        <Typography sx={{ fontWeight: "bold" }}>FULLDEALSUSA.COM</Typography>
+        <Typography sx={{ fontWeight: "bold" }}>The Coupon Hive</Typography>
       </Toolbar>
       <Divider />
       <List sx={{ width: "100%" }}>

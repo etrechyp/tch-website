@@ -13,22 +13,20 @@ export default function App({
 }) {
   return (
     <SessionProvider session={session}>
-      {/* <Script
-        async
-        src="https://www.googletagmanager.com/gtag/js?id=G-MQGGH1PFT1"
-      />
-      <Script id="google-analytics">
-        {`window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-MQGGH1PFT1',{page_path: window.location.pathname,});`}
-      </Script>
-      <Script
-        async
-        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2474677235813996"
-        crossOrigin="anonymous"
-        strategy="lazyOnload"
-      /> */}
+       
+
+        <Script async src="https://www.googletagmanager.com/gtag/js?id=G-RK9NW55GYK"></Script>
+        <Script  id="google-analytics">
+          {`window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-RK9NW55GYK',{page_path: window.location.pathname,});`}
+        </Script>
+
+
+
+        <Script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5715039183452728" crossOrigin="anonymous"></Script>
+
       <Head>
         <title>The Coupon Hive</title>
         <link rel="shortcut icon" href="/isologo.png" />

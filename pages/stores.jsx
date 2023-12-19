@@ -24,21 +24,21 @@ export default function StoresPage() {
   return (
     <Layout>
       <NextSeo
-        title="Fulldealsusa.com | Stores"
-        description="fulldealsusa stores affiliate - the best site for deals, freebies and more..."
+        title="The Coupon Hive | Stores"
+        description="stores affiliate - deals, freebies and more..."
         openGraph={{
-          siteName: "Fulldealsusa",
+          siteName: "The Coupon Hive",
           type: "page",
-          url: "https://www.fulldealsusa.com/stores",
-          title: "fulldealsusa.com | Stores",
+          url: "https://thecouponhive.vercel.app/stores",
+          title: "The Coupon Hive | Stores",
           description:
-            "fulldealsusa stores affiliate - the best site for deals, freebies and more...",
+            "stores affiliate - the best site for deals, freebies and more...",
           images: [
             {
-              url: "https://www.fulldealsusa.com/logo.png",
+              url: "https://www.thecouponhive.vercel.app/logo.png",
               width: 300,
               height: 300,
-              alt: "fulldealsusa.com",
+              alt: "The Coupon Hive",
               type: "image/png",
             },
           ],

@@ -30,7 +30,7 @@ export default function SearchPage() {
     <Layout>
       <NextSeo
         title="Search Product"
-        description="Search deals - the best site for deals, freebies and more..."
+        description="Search deals - deals, freebies and more..."
         openGraph={{
           siteName: "The Coupon Hive",
           type: "page",

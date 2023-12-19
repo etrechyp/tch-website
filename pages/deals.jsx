@@ -72,23 +72,23 @@ export default function DealsPage({ deals }) {
   return (
     <Layout>
       <NextSeo
-        title="Fulldealsusa.com | Deals"
-        description="All deals - the best site for deals, freebies and more..."
+        title="The Coupon Hive | Deals"
+        description="Deals, freebies and more..."
         openGraph={{
-          url: "https://www.fulldealsusa.com/deals",
-          title: "fulldealsusa.com | Deals",
+          url: "https://www.thecouponhive.vercel.app/deals",
+          title: "The Coupon Hive | Deals",
           description:
-            "All deals - the best site for deals, freebies and more...",
+            "Deals, freebies and more...",
           images: [
             {
-              url: "https://www.fulldealsusa.com/logo.png",
+              url: "https://www.thecouponhive.vercel.app/logo.png",
               width: 300,
               height: 300,
-              alt: "fulldealsusa.com",
+              alt: "The Coupon Hive",
               type: "image/png",
             },
           ],
-          siteName: "Fulldealsusa",
+          siteName: "The Coupon Hive",
         }}
       />
       {isMobile ? "" : <WhiteSpace visible />}

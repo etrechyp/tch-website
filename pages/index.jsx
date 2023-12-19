@@ -56,7 +56,7 @@ export default function IndexPage({ amazon, walmart, ebay }) {
               url: "https://thecouponhive.vercel.app/logo.png",
               width: 300,
               height: 300,
-              alt: "Fulldealsusa.com",
+              alt: "The Coupon Hive",
               type: "image/png",
             },
           ],

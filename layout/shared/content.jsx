@@ -42,7 +42,7 @@ export default function Content({ title, data, loading }) {
     return component(data, loading);
   } else if (title === "Walmart") {
     return component(data, loading);
-  } else if (title === "Ebay") {
+  } else if (title === "Woot") {
     return component(data, loading);
   } else if (title === "All Deals") {
     return (

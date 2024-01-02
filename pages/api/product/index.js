@@ -73,9 +73,9 @@ export default async function handleRequest(req, res) {
                         let post = await Product.create(body);
                         //send red social
                         if (post['isActive'] === true) {
-                            // await sendToTelegram(post)
-                            // await sendToFacebook(post)
-                            //await sendToInstagram(post)
+                            await sendToTelegram(post)
+                            await sendToFacebook(post)
+                            // await sendToInstagram(post)
                         }
                         return res.status(201).json({ success: true, message: "product created success" });
                     } else {

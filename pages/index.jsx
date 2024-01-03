@@ -48,7 +48,7 @@ export default function IndexPage({ amazon, walmart, woot }) {
                     siteName: "the Coupon Hive",
                     type: "website",
                     url: "https://thecouponhive.vercel.app/",
-                    title: "Fulldealsusa.com | Home",
+                    title: "The Coupon Hive | Home",
                     description:
                         "the best site for deals, freebies and more...",
                     images: [

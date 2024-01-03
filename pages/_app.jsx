@@ -30,6 +30,8 @@ export default function App({
                 crossOrigin="anonymous"
             ></Script>
 
+            <Script type="text/javascript" src="https://s.skimresources.com/js/257902X1742196.skimlinks.js"></Script>
+
             <Head>
                 <title>The Coupon Hive</title>
                 <link rel="shortcut icon" href="/isologo.png" />

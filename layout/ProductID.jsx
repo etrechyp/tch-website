@@ -29,7 +29,7 @@ export default function ProductID({ product }) {
 
   const styles = {
     priceBox: {
-      display: "flex",
+      display: "grid",
       flexDirection: isMobile ? "row" : "column",
       justifyContent: isMobile ? "center" : "end",
       mt: 3,

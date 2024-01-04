@@ -6,7 +6,7 @@ function sendToTelegram(post) {
             method: 'POST',
             headers: { accept: 'application/json', 'Content-Type': 'application/json' },
             body: JSON.stringify({
-                "title": (post["price"] ? `$${post["price"]} ` : "") + post["name"],
+                "title": (post["price"] ? `$${Number(post["price"]).toFixed(2).replace(/\.00$/, 'xx')} ` : "") + post["name"],
                 "postID": post["_id"],
                 "imgURL": post["images"][0]
             })
@@ -23,7 +23,7 @@ function sendToFacebook(post) {
             method: 'POST',
             headers: { accept: 'application/json', 'Content-Type': 'application/json' },
             body: JSON.stringify({
-                "title": (post["price"] ? `$${post["price"]} ` : "") + post["name"],
+                "title": (post["price"] ? `$${Number(post["price"]).toFixed(2).replace(/\.00$/, 'xx')} ` : "") + post["name"],
                 "postID": post["_id"],
                 "imgURL": post["images"][0]
             })
@@ -44,7 +44,7 @@ function sendToInstagram(post) {
     let message = sprintf(
         "🔥 %s 🔥\n\n👉🏻 %s",
         data['title'],
-        `https://www.fulldealsusa.com/product/${data['postID']}`
+        `https://www.thecouponhive.com/product/${data['postID']}`
     );
 
     const promiseIG = new Promise((resolve, reject) => {

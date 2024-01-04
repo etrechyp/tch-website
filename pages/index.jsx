@@ -9,7 +9,7 @@ import Layout from "../layout/Layout";
 import Content from "../layout/shared/content";
 import WhiteSpace from "../layout/shared/whiteSpace";
 
-export default function IndexPage({ amazon, walmart, woot }) {
+export default function IndexPage({ amazon, kohls, macys, walmart, woot }) {
     const isMobile = useMediaQuery("(max-width: 900px)");
     const Reduce_85 = useMediaQuery(
         "(min-width: 1300px) and (max-width: 1499px)"
@@ -89,12 +89,38 @@ export default function IndexPage({ amazon, walmart, woot }) {
                             loading={loadLastUpdates}
                         />
 
-                        {amazon ? (
+                        {/* {amazon ? (
                             <>
                                 <WhiteSpace visible />
                                 <Content
                                     title="Amazon"
                                     data={amazon}
+                                    loading={false}
+                                />
+                            </>
+                        ) : (
+                            ""
+                        )} */}
+
+                        {kohls ? (
+                            <>
+                                <WhiteSpace visible />
+                                <Content
+                                    title="Kohl's"
+                                    data={kohls}
+                                    loading={false}
+                                />
+                            </>
+                        ) : (
+                            ""
+                        )}
+
+                        {macys ? (
+                            <>
+                                <WhiteSpace visible />
+                                <Content
+                                    title="Macy's"
+                                    data={macys}
                                     loading={false}
                                 />
                             </>
@@ -146,6 +172,14 @@ export async function getServerSideProps() {
         `${process.env.NEXTAUTH_URL}/api/product?pageNumber=1&pageSize=8&store=amazon&active=true`
     );
 
+    const kls = await fetch(
+        `${process.env.NEXTAUTH_URL}/api/product?pageNumber=1&pageSize=8&store=kohl's&active=true`
+    );
+
+    const mcys = await fetch(
+        `${process.env.NEXTAUTH_URL}/api/product?pageNumber=1&pageSize=8&store=macy's&active=true`
+    );
+
     const wal = await fetch(
         `${process.env.NEXTAUTH_URL}/api/product?pageNumber=1&pageSize=8&store=walmart&active=true`
     );
@@ -155,12 +189,16 @@ export async function getServerSideProps() {
     );
 
     const amazon = await amz.json();
+    const kohls = await kls.json();
+    const macys = await mcys.json();
     const walmart = await wal.json();
     const woot = await wt.json();
 
     return {
         props: {
             amazon: amazon.data,
+            kohls: kohls.data,
+            macys: macys.data,
             walmart: walmart.data,
             woot: woot.data,
         },

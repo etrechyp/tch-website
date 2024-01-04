@@ -40,11 +40,6 @@ export default function NavHeader() {
             justifyContent: "center",
             textAlign: "center",
         },
-        ad: {
-            width: "180px",
-            height: "140px",
-            backgroundColor: "#ccc",
-        },
         menuIcon: {
             textAlign: "right",
             width: "100%",

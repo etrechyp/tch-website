@@ -6,7 +6,7 @@ export default function WhiteSpace({ visible }) {
   return (
     <>
       {visible ? (
-        <Box sx={{ m: 2, p: 2 }} component={"div"} className="space-between" />
+        <Box sx={{ m: 1, p: 1 }} component={"div"} className="space-between" />
       ) : (
         ""
       )}

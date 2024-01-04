@@ -19,9 +19,9 @@ export default function App({
             ></Script>
             <Script id="google-analytics">
                 {`window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-RK9NW55GYK',{page_path: window.location.pathname,});`}
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-RK9NW55GYK',{page_path: window.location.pathname,});`}
             </Script>
 
             <Script
@@ -44,7 +44,6 @@ export default function App({
                     property="og:image"
                     content="https://thecouponhive.vercel.app/isologo.png"
                 />
-                <meta name='impact-site-verification' value='3d545a34-c4e0-4edc-93eb-40352692fe2d'></meta>
             </Head>
             <ThemeProvider theme={theme}>
                 <CssBaseline />

@@ -1,54 +1,55 @@
- @import "product.css";
- @import "textEditor.css";
- @import "img-ad.css";
- @import "Grid.css";
+@import "product.css";
+@import "textEditor.css";
+@import "img-ad.css";
+@import "Grid.css";
 
- html,
- body {
-   font-family: "Maven Pro", sans-serif;
-   background: linear-gradient(to bottom, transparent, #ffffff80) #ffffff10;
-   min-height: 100vh;
- }
+html,
+body {
+    font-family: "Maven Pro", sans-serif;
+    background: linear-gradient(to bottom, transparent, #ffffff80) #ffffff10;
+    min-height: 100vh;
+}
 
- #__next {
-   position: absolute;
-   top: 0;
-   width: 100%;
- }
+#__next {
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
 
- #header {
-   width: 100%;
-   max-width: 100%;
-   position: relative;
-   top: 0 !important;
- }
+#header {
+    width: 100%;
+    max-width: 100%;
+    position: sticky;
+    top: 0 !important;
+    z-index: 1000;
+}
 
- #header img {
-   margin: 5px;
-   padding: 5px;
-   object-fit: contain;
- }
+#header img {
+    margin: 5px;
+    padding: 5px;
+    object-fit: contain;
+}
 
- #footer {
-   width: 100%;
-   max-width: 100%;
-   position: relative;
-   bottom: 0 !important;
- }
+#footer {
+    width: 100%;
+    max-width: 100%;
+    position: relative;
+    bottom: 0 !important;
+}
 
- #footer img {
-   margin: 10px;
-   padding: 10px;
-   object-fit: contain;
- }
+#footer img {
+    margin: 10px;
+    padding: 10px;
+    object-fit: contain;
+}
 
- div#aside {
-   top: 20px;
-   position: sticky;
-   z-index: 999;
- }
+div#aside {
+    top: 205px;
+    position: sticky;
+    z-index: 999;
+}
 
- div.ProductIDbyUsing {
-   width: 100%;
-   max-width: 728px;
- }
+div.ProductIDbyUsing {
+    width: 100%;
+    max-width: 728px;
+}

@@ -6,7 +6,7 @@ function sendToTelegram(post) {
             method: 'POST',
             headers: { accept: 'application/json', 'Content-Type': 'application/json' },
             body: JSON.stringify({
-                "title": (post["price"] ? `$${Number(post["price"]).toFixed(2).replace(/\.00$/, 'xx')} ` : "") + post["name"],
+                "title": (post["price"] ? `$${Number(post["price"]).toFixed(2).replace(/\.00$/, '.xx')} ` : "") + post["name"],
                 "postID": post["_id"],
                 "imgURL": post["images"][0]
             })
@@ -23,7 +23,7 @@ function sendToFacebook(post) {
             method: 'POST',
             headers: { accept: 'application/json', 'Content-Type': 'application/json' },
             body: JSON.stringify({
-                "title": (post["price"] ? `$${Number(post["price"]).toFixed(2).replace(/\.00$/, 'xx')} ` : "") + post["name"],
+                "title": (post["price"] ? `$${Number(post["price"]).toFixed(2).replace(/\.00$/, '.xx')} ` : "") + post["name"],
                 "postID": post["_id"],
                 "imgURL": post["images"][0]
             })

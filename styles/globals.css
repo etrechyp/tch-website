@@ -44,7 +44,7 @@ body {
 }
 
 div#aside {
-    top: 205px;
+    top: 150px;
     position: sticky;
     z-index: 999;
 }

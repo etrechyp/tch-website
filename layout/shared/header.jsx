@@ -30,9 +30,12 @@ export default function NavHeader() {
     const [applyStyles, setApplyStyles] = useState(false); // Estado para aplicar los estilos
 
     const styles = {
+        cont: {
+            height: "100px"
+        },
         logo: {
-            maxWidth: "280px",
-            height: "120px",
+            maxWidth: "270px",
+            height: "90px",
         },
         menuLink: {
             fontSize: 18,
@@ -65,8 +68,8 @@ export default function NavHeader() {
                     borderColor: "gray",
                 }}
             >
-                <Grid container sx={{ display: isMobile ? "flex" : "none" }}>
-                    <Grid item xs={3} textAlign={isMobile ? "left" : "center"}>
+                <Grid container style={styles.cont} sx={{ display: isMobile ? "flex" : "none" }}>
+                    <Grid item xs={8} sm={3} textAlign={isMobile ? "left" : "center"}>
                         <Link href="/">
                             <img
                                 style={styles.logo}
@@ -77,7 +80,8 @@ export default function NavHeader() {
                     </Grid>
                     <Grid
                         item
-                        xs={9}
+                        xs={4}
+                        sm={9}
                         sx={{
                             display: "flex",
                             alignItems: "center",

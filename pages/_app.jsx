@@ -42,7 +42,7 @@ export default function App({
                 />
                 <meta
                     property="og:image"
-                    content="https://thecouponhive.vercel.app/isologo.png"
+                    content="https://thecouponhive.com/isologo.png"
                 />
             </Head>
             <ThemeProvider theme={theme}>

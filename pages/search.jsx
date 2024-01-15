@@ -34,16 +34,16 @@ export default function SearchPage() {
         openGraph={{
           siteName: "The Coupon Hive",
           type: "page",
-          url: "https://thecouponhive.vercel.app/search",
-          title: "Search Product",
+          url: "https://thecouponhive.com/search",
+          title: "The Coupon Hive | Search",
           description:
             "Search deals - the best site for deals, freebies and more...",
           images: [
             {
-              url: "https://thecouponhive.vercel.app/isologo.png",
+              url: "https://thecouponhive.com/isologo.png",
               width: 300,
               height: 300,
-              alt: "https://thecouponhive.vercel.app/",
+              alt: "https://thecouponhive.com/",
               type: "image/png",
             },
           ],

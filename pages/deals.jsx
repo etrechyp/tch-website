@@ -75,13 +75,13 @@ export default function DealsPage({ deals }) {
         title="The Coupon Hive | Deals"
         description="Deals, freebies and more..."
         openGraph={{
-          url: "https://www.thecouponhive.vercel.app/deals",
+          url: "https://www.thecouponhive.com/deals",
           title: "The Coupon Hive | Deals",
           description:
             "Deals, freebies and more...",
           images: [
             {
-              url: "https://www.thecouponhive.vercel.app/isologo.png",
+              url: "https://www.thecouponhive.com/isologo.png",
               width: 300,
               height: 300,
               alt: "The Coupon Hive",

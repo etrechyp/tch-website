@@ -25,17 +25,17 @@ export default function StoresPage() {
     <Layout>
       <NextSeo
         title="The Coupon Hive | Stores"
-        description="stores affiliate - deals, freebies and more..."
+        description="stores - deals, freebies and more..."
         openGraph={{
           siteName: "The Coupon Hive",
           type: "page",
-          url: "https://thecouponhive.vercel.app/stores",
+          url: "https://thecouponhive.com/stores",
           title: "The Coupon Hive | Stores",
           description:
             "stores affiliate - the best site for deals, freebies and more...",
           images: [
             {
-              url: "https://www.thecouponhive.vercel.app/isologo.png",
+              url: "https://www.thecouponhive.com/isologo.png",
               width: 300,
               height: 300,
               alt: "The Coupon Hive",

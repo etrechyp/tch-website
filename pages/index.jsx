@@ -45,15 +45,15 @@ export default function IndexPage({ amazon, kohls, macys, walmart, woot }) {
                 title="The Coupon Hive"
                 description="Get the best promos and deals"
                 openGraph={{
-                    siteName: "the Coupon Hive",
+                    siteName: "The Coupon Hive",
                     type: "website",
-                    url: "https://thecouponhive.vercel.app/",
+                    url: "https://thecouponhive.com/",
                     title: "The Coupon Hive | Home",
                     description:
                         "the best site for deals, freebies and more...",
                     images: [
                         {
-                            url: "https://thecouponhive.vercel.app/isologo.png",
+                            url: "https://thecouponhive.com/isologo.png",
                             width: 300,
                             height: 300,
                             alt: "The Coupon Hive",

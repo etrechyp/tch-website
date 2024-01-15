@@ -22,12 +22,12 @@ export default function ProductPage({ product }) {
         openGraph={{
           siteName: "The Coupon Hive",
           type: "article",
-          url: `https://thecouponhive.vercel.app/product/${product?._id}`,
+          url: `https://thecouponhive.com/product/${product?._id}`,
           title: product?.name ?? "The Coupon Hive",
-          description: product?.name ?? "DEALS, OFFERS, PROMOTIONS and MORE...",
+          description: product?.name ?? "the best site for deals, freebies and more...",
           images: [
             {
-              url: product?.images[0] ?? "https://thecouponhive.vercel.app/isologo.png",
+              url: product?.images[0] ?? "https://thecouponhive.com/isologo.png",
               width: 300,
               height: 300,
               alt: product?.name ?? "The Coupon Hive",

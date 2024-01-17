@@ -50,7 +50,7 @@ export default function IndexPage({ amazon, kohls, macys, walmart, woot }) {
                     url: "https://thecouponhive.com/",
                     title: "The Coupon Hive | Home",
                     description:
-                        "the best site for deals, freebies and more...",
+                        "Unlock unbeatable discounts, freebies, and exclusive coupons at The Coupon Hive, your smart shopping destination! 🐝🛍",
                     images: [
                         {
                             url: "https://thecouponhive.com/isologo.png",

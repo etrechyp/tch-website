@@ -15,22 +15,14 @@ export default function App({
         <SessionProvider session={session}>
             <Script
                 async
-                src="https://www.googletagmanager.com/gtag/js?id=G-RK9NW55GYK"
+                src="https://www.googletagmanager.com/gtag/js?id=G-ZRW9HXVMMM"
             ></Script>
             <Script id="google-analytics">
                 {`window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-RK9NW55GYK',{page_path: window.location.pathname,});`}
+            gtag('config', 'G-ZRW9HXVMMM',{page_path: window.location.pathname,});`}
             </Script>
-
-            <Script
-                async
-                src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5715039183452728"
-                crossOrigin="anonymous"
-            ></Script>
-
-            <Script type="text/javascript" src="https://s.skimresources.com/js/257902X1742196.skimlinks.js"></Script>
 
             <Head>
                 <title>The Coupon Hive</title>

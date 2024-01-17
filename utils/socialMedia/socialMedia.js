@@ -2,7 +2,7 @@ import sprintf from 'sprintf';
 
 function sendToTelegram(post) {
     const promiseTG = new Promise((resolve, reject) => {
-        fetch(`http://3.140.247.198:8082/api/tg/photo`, {
+        fetch(`localhost:8082/api/tg/photo`, {
             method: 'POST',
             headers: { accept: 'application/json', 'Content-Type': 'application/json' },
             body: JSON.stringify({
@@ -19,7 +19,7 @@ function sendToTelegram(post) {
 
 function sendToFacebook(post) {
     const promiseFB = new Promise((resolve, reject) => {
-        fetch(`http://3.140.247.198:8082/api/fb/photo`, {
+        fetch(`http://localhost:8082/api/fb/photo`, {
             method: 'POST',
             headers: { accept: 'application/json', 'Content-Type': 'application/json' },
             body: JSON.stringify({

@@ -43,7 +43,7 @@ export default function IndexPage({ amazon, kohls, macys, walmart, woot }) {
         <Layout>
             <NextSeo
                 title="The Coupon Hive"
-                description="Get the best promos and deals"
+                description="Unlock unbeatable discounts, freebies, and exclusive coupons at The Coupon Hive, your smart shopping destination! 🐝🛍"
                 openGraph={{
                     siteName: "The Coupon Hive",
                     type: "website",

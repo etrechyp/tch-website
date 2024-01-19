@@ -53,7 +53,7 @@ export default function IndexPage({ amazon, kohls, macys, walmart, woot }) {
                         "Unlock unbeatable discounts, freebies, and exclusive coupons at The Coupon Hive, your smart shopping destination! 🐝🛍",
                     images: [
                         {
-                            url: "https://thecouponhive.com/isologo.png",
+                            url: "https://thecouponhive.com/logo-2.png",
                             width: 300,
                             height: 300,
                             alt: "The Coupon Hive",

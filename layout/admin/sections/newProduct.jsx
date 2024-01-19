@@ -15,9 +15,10 @@ import {
 import GenericTextEditor from "../widgets/GenericTextEditor";
 import FileDragAndDrop from "../widgets/FileDragAndDrop";
 import Mensaje from "./user/content/msg";
+import genPID from "../../../utils/PidGen";
 
-const defaultStore = "64ca61a37316a790c0ce7dd3";
-const defaultCategory = "64ca5334d913b7a9310c37ea";
+const defaultStore = "6545509f6b80751188a7116a";
+const defaultCategory = "654553878c91e6c2667052da";
 
 export default function ProductSection() {
   const { query } = useRouter();
@@ -50,6 +51,7 @@ export default function ProductSection() {
   const [store, setStore] = useState(defaultStore); // default amazon
   const [category, setCategory] = useState(defaultCategory); //default uncategorized
   const [title, setTitle] = useState("");
+  const [pid, setPid] = useState("");
   const [description, setDescription] = useState("");
   const [imgURL, setImgURL] = useState("");
   const [price, setPrice] = useState("");
@@ -67,6 +69,7 @@ export default function ProductSection() {
     let formData = new FormData();
 
     let product = {
+      pid: genPID(),
       name: title,
       description: description,
       category: category,
@@ -206,6 +209,7 @@ export default function ProductSection() {
   };
 
   const clearAll = () => {
+    setPid("");
     setTitle("");
     setDescription("");
     setStore(defaultStore);

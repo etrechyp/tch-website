@@ -1,6 +1,10 @@
 import { Schema, model, models } from "mongoose";
 
 const productSchema = new Schema({
+    pid: {
+        type: String,
+        ttrim: true
+    },
     name: {
         type: String,
         required: [true, "Please enter product name"],

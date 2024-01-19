@@ -3,7 +3,8 @@ import { Schema, model, models } from "mongoose";
 const productSchema = new Schema({
     pid: {
         type: String,
-        ttrim: true
+        unique: true,
+        trim: true
     },
     name: {
         type: String,

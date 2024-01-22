@@ -23,8 +23,8 @@ export default function App({
             gtag('js', new Date());
             gtag('config', 'G-ZRW9HXVMMM',{page_path: window.location.pathname,});`}
             </Script>
-            <Script 
-                async 
+            <Script
+                async
                 src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5715039183452728"
                 crossOrigin="anonymous"
                 strategy="lazyOnload"
@@ -32,14 +32,48 @@ export default function App({
             <Head>
                 <title>The Coupon Hive</title>
                 <link rel="shortcut icon" href="/isologo.png" />
-                <meta property="og:title" content="Welcome" />
+                <meta
+                    name="description"
+                    content="Unlock unbeatable discounts, freebies, and exclusive coupons at The Coupon Hive, your smart shopping destination! 🐝🛍"
+                />
+                <meta
+                    name="keywords"
+                    content="coupon, deals, promotions, discounts"
+                />
+                <meta http-equiv="content-language" content="es" />
+                <meta
+                    name="viewport"
+                    content="width=device-width, initial-scale=1.0"
+                />
+                <meta charSet="UTF-8" />
+                <meta property="og:title" content="The Coupon Hive" />
                 <meta
                     property="og:description"
-                    content="Get the best promos and deals"
+                    content="Unlock unbeatable discounts, freebies, and exclusive coupons at The Coupon Hive, your smart shopping destination! 🐝🛍"
                 />
                 <meta
                     property="og:image"
                     content="https://thecouponhive.com/isologo.png"
+                />
+                <link rel="canonical" href="https://thecouponhive.com" />
+                <link rel="icon" href="/isologo.png" />
+                <meta name="twitter:card" content="summary_large_image" />
+                <meta name="twitter:site" content="@theCouponHive" />
+                <meta name="twitter:title" content="The Coupon Hive" />
+                <meta
+                    name="twitter:description"
+                    content="Unlock unbeatable discounts, freebies, and exclusive coupons at The Coupon Hive, your smart shopping destination! 🐝🛍"
+                />
+                <meta
+                    name="twitter:image"
+                    content="https://thecouponhive.com/isologo.png"
+                />
+                <meta name="robots" content="index, follow" />
+                <link
+                    rel="sitemap"
+                    type="application/xml"
+                    title="Sitemap"
+                    href="/sitemap.xml"
                 />
             </Head>
             <ThemeProvider theme={theme}>

@@ -1,5 +1,4 @@
 import { Box, Grid, useMediaQuery } from "@mui/material";
-import Image from "next/image";
 import { NextSeo } from "next-seo";
 import AsideSection from "@/layout/shared/aside";
 import ProductID from "@/layout/ProductID";
@@ -22,7 +21,7 @@ export default function ProductPage({ product }) {
         openGraph={{
           siteName: "The Coupon Hive",
           type: "article",
-          url: `https://thecouponhive.com/p/${product?._id}`,
+          url: `https://thecouponhive.com/p/${product?.pid}`,
           title: product?.name ?? "The Coupon Hive",
           description: product?.name ?? "the best site for deals, freebies and more...",
           images: [

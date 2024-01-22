@@ -75,6 +75,24 @@ export default function App({
                     title="Sitemap"
                     href="/sitemap.xml"
                 />
+                <script type="application/ld+json">
+                {`
+                    {
+                        "@context": "http://schema.org",
+                        "@type": "Organization",
+                        "name": "The Coupon Hive",
+                        "url": "https://thecouponhive.com",
+                        "logo": "https://thecouponhive.com/isologo.png",
+                        "sameAs": [
+                            "https://twitter.com/theCouponHive",
+                            "https://www.facebook.com/theCouponHive",
+                            "https://www.instagram.com/theCouponHive",
+                            "https://www.tiktok.com/@theCouponHive",
+                            "https://t.me/theCouponHive",
+                        ]
+                    }
+                `}
+            </script>
             </Head>
             <ThemeProvider theme={theme}>
                 <CssBaseline />

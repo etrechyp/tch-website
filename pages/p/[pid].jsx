@@ -60,21 +60,20 @@ export default function ProductPage({ product }) {
 }
 
 export async function getStaticProps({ params }) {
-  console.log({params})
-  const { id } = params;
+  const { pid } = params;
 
-  const res = await fetch(`https://thecouponhive.com/api/product/${id}`);
+  const res = await fetch(`${process.env.NEXTAUTH_URL}/api/product/${pid}`);
   const { product } = await res.json();
 
   return { props: { product }, revalidate: 10 };
 }
 
 export async function getStaticPaths() {
-  const res = await fetch("https://thecouponhive.com/api/product?getAll=true");
+  const res = await fetch(`${process.env.NEXTAUTH_URL}/api/product?getAll=true`);
   const { data } = await res.json();
 
   const paths = data.map((post) => ({
-    params: { id: post.pid },
+    params: { pid: post.pid },
   }));
 
   return { paths, fallback: "blocking" };

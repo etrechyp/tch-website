@@ -7,7 +7,7 @@ function sendToTelegram(post) {
             headers: { accept: 'application/json', 'Content-Type': 'application/json' },
             body: JSON.stringify({
                 "title": (post["price"] ? `$${Number(post["price"]).toFixed(2).replace(/\.00$/, '.xx')} ` : "") + post["name"],
-                "postID": post["_id"],
+                "postID": post["pid"],
                 "imgURL": post["images"][0]
             })
         }).then(res => res.json()).then(res => resolve(res)).catch(e => reject(e))
@@ -24,7 +24,7 @@ function sendToFacebook(post) {
             headers: { accept: 'application/json', 'Content-Type': 'application/json' },
             body: JSON.stringify({
                 "title": (post["price"] ? `$${Number(post["price"]).toFixed(2).replace(/\.00$/, '.xx')} ` : "") + post["name"],
-                "postID": post["_id"],
+                "postID": post["pid"],
                 "imgURL": post["images"][0]
             })
         }).then(res => res.json()).then(res => resolve(res)).catch(e => reject(e))
@@ -36,7 +36,7 @@ function sendToFacebook(post) {
 function sendToInstagram(post) {
     let data = {
         "title": (post["price"] ? `$${post["price"]} ` : "") + post["name"],
-        "postID": post["_id"],
+        "postID": post["pid"],
         "imgURL": post["images"][0]
     }
     console.log(data['imgURL'])

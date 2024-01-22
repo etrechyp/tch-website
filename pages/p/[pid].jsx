@@ -75,5 +75,7 @@ export async function getStaticPaths() {
     params: { pid: post.pid },
   }));
 
+console.log(paths)
+
   return { paths, fallback: "blocking" };
 }

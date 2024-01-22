@@ -23,6 +23,12 @@ export default function App({
             gtag('js', new Date());
             gtag('config', 'G-ZRW9HXVMMM',{page_path: window.location.pathname,});`}
             </Script>
+            <Script 
+                async 
+                src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5715039183452728"
+                crossOrigin="anonymous"
+                strategy="lazyOnload">
+            </Script>
 
             <Head>
                 <title>The Coupon Hive</title>

@@ -59,12 +59,28 @@ export default function ProductPage({ product }) {
 }
 
 export async function getStaticProps({ params }) {
-  const { pid } = params;
+  try {
+    const { pid } = params;
 
-  const res = await fetch(`${process.env.NEXTAUTH_URL}/api/product/${pid}`);
-  const { product } = await res.json();
+    console.log(params)
+    // Obtener datos del producto basados en pid
+    const res = await fetch(`${process.env.NEXTAUTH_URL}/api/product/${pid}`);
+    const { product } = await res.json();
 
-  return { props: { product }, revalidate: 10 };
+    if (!product) {
+      // Si el producto no se encuentra, retorna una página 404
+      return {
+        notFound: true,
+      };
+    }
+
+    return { props: { product }, revalidate: 10 };
+  } catch (error) {
+    console.error("Error al obtener datos del producto:", error);
+    return {
+      notFound: true,
+    };
+  }
 }
 
 export async function getStaticPaths() {
@@ -74,8 +90,6 @@ export async function getStaticPaths() {
   const paths = data.map((post) => ({
     params: { pid: post.pid },
   }));
-
-console.log(paths)
 
   return { paths, fallback: "blocking" };
 }

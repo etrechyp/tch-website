@@ -80,21 +80,35 @@ export default function ProductPage({ product }) {
 }
 
 export async function getStaticProps({ params }) {
-    try {
-        const { pid } = params;
-        const res = await fetch(
-            `${process.env.NEXTAUTH_URL}/api/product/${pid}`
-        );
-        const { product } = await res.json();
+  try {
+      const { pid } = params;
+      const res = await fetch(
+          `${process.env.NEXTAUTH_URL}/api/product/${pid}`
+      );
 
-        return { props: { product }, revalidate: 10 };
-    } catch (error) {
-        console.error("Error al obtener datos del producto:", error);
-        return {
-            notFound: true,
-        };
-    }
+      // Verifica si la respuesta es exitosa (código 200)
+      if (res.ok) {
+          const { product } = await res.json();
+
+          // Verifica si 'product' está presente
+          if (product) {
+              return { props: { product }, revalidate: 10 };
+          } else {
+              console.error(`Los datos del producto no fueron encontrados.`);
+          }
+      } else {
+          console.error(`Error en la respuesta del servidor: ${res.status}`);
+      }
+  } catch (error) {
+      console.error("Error al obtener datos del producto:", error);
+  }
+
+  // Si hay algún problema, regresa { notFound: true }
+  return {
+      notFound: true,
+  };
 }
+
 
 export async function getStaticPaths() {
     const res = await fetch(

@@ -43,7 +43,7 @@ export default function ProductCard({ product, loading }) {
               disabled={loading}
             >
               {Array.isArray(product?.images) && product?.images.length > 0 ? (
-                <Link href={"/p/" + product?._id}>
+                <Link href={"/p/" + product?.pid}>
                   <img
                     src={product?.images[0]}
                     width={isMobile ? 100 : 150}
@@ -185,8 +185,8 @@ export default function ProductCard({ product, loading }) {
                     m: 0,
                   }}
                   variant="contained"
-                  href={"/p/" + product?._id}
-                  disabled={product?._id ? false : true}
+                  href={"/p/" + product?.pid}
+                  disabled={product?.pid ? false : true}
                 >
                   See Deal
                 </Button>

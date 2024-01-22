@@ -16,7 +16,7 @@ export default async function handleRequest(req, res) {
     switch (method) {
         case "GET":
             try {
-                const product = await Product.findOne({ _id: query.id })
+                const product = await Product.findOne({ pid: query.id })
                     .populate("store", "_id name image")
                     .populate("category", "_id name");
 
@@ -31,7 +31,7 @@ export default async function handleRequest(req, res) {
                 if (token) {
                     const verify = jwt.verify(token?.access_token, secret)
                     if (verify) {
-                        const product = await Product.findByIdAndUpdate({ _id: query.id }, body, { new: true })
+                        const product = await Product.findByIdAndUpdate({ pid: query.id }, body, { new: true })
                             .populate("store", "_id name")
                             .populate("category", "_id name");
 
@@ -63,7 +63,7 @@ export default async function handleRequest(req, res) {
                                     if (res.success) { console.log(res.message) }
                                 })
                         }
-                        const deleted = await Product.findOneAndDelete({ _id: id });
+                        const deleted = await Product.findOneAndDelete({ pid: id });
 
                         return res.status(200).json({ success: true, message: "Product deleted", code: 200, deleted });
                     } else {

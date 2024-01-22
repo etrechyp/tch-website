@@ -60,20 +60,21 @@ export default function ProductPage({ product }) {
 }
 
 export async function getStaticProps({ params }) {
+  console.log({params})
   const { id } = params;
 
-  const res = await fetch(`https://thecouponhive.vercel.app/api/product/${id}`);
+  const res = await fetch(`https://thecouponhive.com/api/product/${id}`);
   const { product } = await res.json();
 
   return { props: { product }, revalidate: 10 };
 }
 
 export async function getStaticPaths() {
-  const res = await fetch("https://thecouponhive.vercel.app/api/product?getAll=true");
+  const res = await fetch("https://thecouponhive.com/api/product?getAll=true");
   const { data } = await res.json();
 
   const paths = data.map((post) => ({
-    params: { id: post._id },
+    params: { id: post.pid },
   }));
 
   return { paths, fallback: "blocking" };

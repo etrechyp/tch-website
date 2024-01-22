@@ -6,4 +6,4 @@ Disallow: /search/
 Disallow: /stores/
 Disallow: /disclosure/
 
-Sitemap: /sitemap.xml
+Sitemap: https://thecouponhive.com/sitemap.xml

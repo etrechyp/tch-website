@@ -31,7 +31,7 @@ export default function App({
             />
             <Head>
                 <title>The Coupon Hive</title>
-                <link rel="shortcut icon" href="/isologo.png" />
+                <link rel="shortcut icon" href="https://thecouponhive.com/isologo.png" />
                 <meta
                     name="description"
                     content="Unlock unbeatable discounts, freebies, and exclusive coupons at The Coupon Hive, your smart shopping destination! 🐝🛍"
@@ -56,7 +56,7 @@ export default function App({
                     content="https://thecouponhive.com/isologo.png"
                 />
                 <link rel="canonical" href="https://thecouponhive.com" />
-                <link rel="icon" href="/isologo.png" />
+                <link rel="icon" href="https://thecouponhive.com/isologo.png" />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:site" content="@theCouponHive" />
                 <meta name="twitter:title" content="The Coupon Hive" />
